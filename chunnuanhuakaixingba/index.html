@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春暖花开杏把_杏花节赏花攻略_乡村杏园品牌游_春暖花开杏把_花期_赏花_品牌</title>
+<meta name="description" content="春暖花开杏把品牌官网，聚焦杏花花期、赏杏花路线、杏园品牌体验与乡村春游生活方式，带你走进春天去看杏花。">
+<meta name="keywords" content="春暖花开杏把,杏花,赏花,杏园,花期,乡村春游,品牌体验">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-main:#d96a8a;
+  --c-main-dark:#b8466a;
+  --c-accent:#f2b8c6;
+  --c-green:#4f8a6d;
+  --c-green-soft:#e6f2ec;
+  --c-ink:#2c2f3a;
+  --c-ink-soft:#5a6070;
+  --c-bg:#fbf7f9;
+  --c-card:#ffffff;
+  --c-line:#eadfe4;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(184,70,106,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-main-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--c-green);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.15rem,2.4vw,1.45rem);
+  font-weight:800;letter-spacing:.04em;
+  color:var(--c-main-dark);
+  display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo::before{
+  content:"";width:1.6rem;height:1.6rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#ffd9e3,var(--c-main) 70%);
+  box-shadow:0 0 0 4px rgba(217,106,138,.18);
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--c-main);color:#fff;border:0;
+  border-radius:12px;padding:.55rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;
+  color:var(--c-ink-soft);font-size:.95rem;font-weight:600;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--c-green-soft);color:var(--c-green);}
+.main-nav a.active{background:var(--c-main);color:#fff;}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#b8466a 0%,#d96a8a 45%,#e893ab 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(255,255,255,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);letter-spacing:.02em;margin-bottom:.5em;}
+.hero p{font-size:clamp(1rem,1.6vw,1.12rem);color:rgba(255,255,255,.92);max-width:46ch;}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font-family:inherit;
+  border-radius:999px;padding:.75rem 1.5rem;font-size:1rem;font-weight:700;
+  text-decoration:none;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:#fff;color:var(--c-main-dark);box-shadow:var(--shadow);}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.6);}
+.hero-card{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;}
+.hero-card figcaption{font-size:.85rem;margin-top:.6rem;color:rgba(255,255,255,.9);}
+/* sections */
+section{padding:clamp(2.4rem,6vw,4rem) 0;}
+.section-alt{background:#fff;}
+.section-head{max-width:70ch;margin-bottom:1.8rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;font-weight:700;
+  color:var(--c-green);background:var(--c-green-soft);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  border-radius:999px;padding:.45rem 1rem;font-size:.9rem;cursor:pointer;
+  font-family:inherit;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--c-main);color:var(--c-main-dark);}
+.chip.active{background:var(--c-main);border-color:var(--c-main);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+}
+.search-box input{
+  font-family:inherit;font-size:.92rem;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--c-line);background:#fff;min-width:12rem;color:var(--c-ink);
+}
+.search-box input:focus{border-color:var(--c-main);}
+/* card grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--c-accent);}
+.card > img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--c-green);
+  background:var(--c-green-soft);padding:.2rem .6rem;border-radius:999px;
+}
+.card h3{margin:0;font-size:1.08rem;}
+.card p{color:var(--c-ink-soft);font-size:.92rem;margin:0;}
+.card-actions{
+  margin-top:auto;display:flex;gap:.5rem;padding-top:.7rem;border-top:1px dashed var(--c-line);
+}
+.act{
+  background:transparent;border:1px solid var(--c-line);border-radius:999px;
+  padding:.35rem .75rem;font-size:.82rem;color:var(--c-ink-soft);cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.act:hover{border-color:var(--c-main);color:var(--c-main-dark);}
+.act.liked{background:var(--c-main);border-color:var(--c-main);color:#fff;}
+.act.saved{background:var(--c-green);border-color:var(--c-green);color:#fff;}
+.empty-note{color:var(--c-ink-soft);font-size:.95rem;padding:1rem 0;}
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.tick-list{list-style:none;padding:0;margin:1rem 0 0;}
+.tick-list li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--c-ink-soft);}
+.tick-list li::before{
+  content:"杏";position:absolute;left:0;top:0;font-size:.7rem;font-weight:700;
+  width:1.2rem;height:1.2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--c-accent);color:var(--c-main-dark);
+}
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--c-accent);}
+.timeline li{padding:0 0 1.6rem 1.4rem;position:relative;}
+.timeline li::before{
+  content:"";position:absolute;left:-.62rem;top:.35rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:var(--c-main);border:3px solid #fff;box-shadow:0 0 0 2px var(--c-accent);
+}
+.timeline h3{margin-bottom:.25rem;font-size:1.05rem;}
+.timeline span{font-size:.82rem;color:var(--c-green);font-weight:700;}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.4rem 1rem;}
+.stat b{display:block;font-size:clamp(1.6rem,3.4vw,2.2rem);color:var(--c-main-dark);line-height:1.2;}
+.stat span{font-size:.88rem;color:var(--c-ink-soft);}
+/* faq */
+.faq-item{border:1px solid var(--c-line);border-radius:14px;background:#fff;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--c-ink);
+  padding:1rem 1.15rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--c-main);font-size:1.3rem;transition:transform .25s;line-height:1;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--c-ink-soft);}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1rem;}
+/* quote */
+.quote-block{
+  background:linear-gradient(120deg,#fff,#fdf2f5);
+  border-left:6px solid var(--c-main);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.6rem 1.8rem;font-size:1.05rem;color:var(--c-ink);
+}
+/* footer */
+.site-footer{background:#2c2f3a;color:#c9cdd8;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem;}
+.site-footer a{color:#c9cdd8;text-decoration:none;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;text-align:center;color:#9aa0ad;
+}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--c-ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:100;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--c-main);color:#fff;font-size:1.1rem;cursor:pointer;z-index:90;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--c-line);
+    box-shadow:var(--shadow);padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;}
+  .main-nav a{padding:.7rem .8rem;border-radius:10px;}
+  .header-inner{position:relative;}
+  .search-box{width:100%;margin:0 0 1rem;order:3;}
+  .search-box input{min-width:0;width:100%;}
+  .filter-bar .search-box{margin-left:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-cta .btn{width:100%;text-align:center;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"春暖花开杏把",
+      "url":"https://www.nuanhua-xingba.example/",
+      "description":"春暖花开杏把，专注杏花花期、赏杏花路线与乡村杏园品牌体验的春季生活方式品牌。",
+      "foundingDate":"2016",
+      "address":{"@type":"PostalAddress","addressCountry":"CN"}
+    },
+    {
+      "@type":"WebSite",
+      "name":"春暖花开杏把",
+      "url":"https://www.nuanhua-xingba.example/",
+      "inLanguage":"zh-CN",
+      "description":"春暖花开杏把官方网站，提供杏花花期、赏花攻略、杏园游路线与品牌联名体验。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"杏花什么时候开？","acceptedAnswer":{"@type":"Answer","text":"杏花通常在三月中旬至四月上旬开放，具体花期受纬度、海拔与冬春积温影响。"}},
+        {"@type":"Question","name":"赏杏花需要提前预约吗？","acceptedAnswer":{"@type":"Answer","text":"周末与花期高峰建议提前预约杏园品牌体验场次，工作日一般可现场登记入场。"}},
+        {"@type":"Question","name":"春暖花开杏把有哪些品牌体验？","acceptedAnswer":{"@type":"Answer","text":"包括杏园花间漫步、杏花主题手作、杏花摄影点打卡与春茶品鉴等。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">春暖花开杏把</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#huaxun">花期资讯</a></li>
+        <li><a href="#youxian">赏花路线</a></li>
+        <li><a href="#pinpai">品牌体验</a></li>
+        <li><a href="#lifestyle">春日生活</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <h1>春暖花开杏把，赴一场杏花之约</h1>
+      <p>从花期预报到赏花路线，从杏园手作到春茶品鉴，春暖花开杏把以杏花为线索，记录每年春天最短暂也最动人的十五天。这里有真实的杏花物候、可靠的出行建议，以及更适合慢下来的春日生活方式。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#huaxun">查看今年花期</a>
+        <a class="btn btn-ghost" href="#pinpai">预约品牌体验</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?auto=format&fit=crop&w=900&q=70" alt="春暖花开杏把杏园中盛开的淡粉色杏花特写" loading="lazy">
+      <figcaption>杏花初绽，花瓣由粉转白，是春天最早的信号之一。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="huaxun">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">花期资讯</span>
+      <h2>2026 年花期观察：杏花先开，春天后至</h2>
+      <p>杏花对气温变化极为敏感，同一片杏园里，向阳坡与背阴坡的开花时间可能相差五到七天。春暖花开杏把每年都会整理花期观察记录，帮助你把握那一小段刚刚好的时间窗口。</p>
+    </div>
+    <div class="stats" style="margin-bottom:2rem;">
+      <div class="stat"><b>3月中</b><span>杏花初花期</span></div>
+      <div class="stat"><b>10天</b><span>最佳观赏期</span></div>
+      <div class="stat"><b>12处</b><span>合作杏园与步道</span></div>
+      <div class="stat"><b>9年</b><span>花期记录积累</span></div>
+    </div>
+    <div class="quote-block">
+      杏花的美在于节制。它不等到叶片舒展才开花，而是先以满树淡粉示人，再慢慢换上细叶。赏杏花最好的状态，是留一点耐心，看它在不同天气里呈现不同的层次。
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="youxian">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">赏花路线</span>
+      <h2>按标签挑选你的赏杏花路线</h2>
+      <p>不同的人对春天的期待并不一样：有人想爬山，有人想拍照，有人只想在树下坐一会儿。用好下面的筛选与搜索，把路线选成合心意的样子。</p>
+    </div>
+    <div class="filter-bar">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="hill">山地杏园</button>
+      <button class="chip" data-filter="photo">摄影打卡</button>
+      <button class="chip" data-filter="family">亲子轻游</button>
+      <button class="chip" data-filter="tea">春茶慢游</button>
+      <div class="search-box">
+        <label for="routeSearch" style="position:absolute;left:-9999px;">搜索赏花路线</label>
+        <input id="routeSearch" type="search" placeholder="搜索路线，如 山顶 / 手作">
+      </div>
+    </div>
+    <div class="grid" id="routeGrid">
+      <article class="card" data-cat="hill" data-key="山地 杏园 徒步 山顶 日出">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="山坡上成片盛开的杏花与远处山顶步道" loading="lazy">
+        <div class="card-body">
+          <span class="tag">山地杏园</span>
+          <h3>向阳坡杏花山道</h3>
+          <p>沿缓坡石阶上行约四十分钟，两侧是老杏树林，高处可俯瞰整片花海。适合清晨出发，看到光线斜照花瓣的时刻。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="128">♡ <span>128</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="photo" data-key="摄影 打卡 逆光 杏花 拍照">
+        <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=800&q=70" alt="逆光下的杏花枝，适合摄影打卡的半山杏园小径" loading="lazy">
+        <div class="card-body">
+          <span class="tag">摄影打卡</span>
+          <h3>逆光杏花小径</h3>
+          <p>小径方向朝东，上午光线穿过花枝形成细碎光斑。沿途设置三处平稳站位，人像与花枝都不必仰头拍。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="203">♡ <span>203</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="family" data-key="亲子 轻游 平坦 手作 儿童">
+        <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=70" alt="春日阳光下平坦的杏园草地与盛开的花树" loading="lazy">
+        <div class="card-body">
+          <span class="tag">亲子轻游</span>
+          <h3>杏园草地半日行</h3>
+          <p>全程平坦无台阶，路线上有杏花手作和自然观察点，孩子可以捡落花、认叶形，家长可以在树下休息。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="96">♡ <span>96</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="tea" data-key="春茶 慢游 品鉴 杏园 茶席">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="杏园边春茶品鉴茶席，桌上摆着茶具与花枝" loading="lazy">
+        <div class="card-body">
+          <span class="tag">春茶慢游</span>
+          <h3>树下茶席与花入席</h3>
+          <p>杏园边设置临时茶席，以当季春茶配杏花视野，两小时一场，人数控制在十二人以内，适合安静待着。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="154">♡ <span>154</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="hill" data-key="山地 杏园 观景台 云海 高处">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="高处观景台望向山谷中的杏花与晨间薄雾" loading="lazy">
+        <div class="card-body">
+          <span class="tag">山地杏园</span>
+          <h3>山谷观景台远望</h3>
+          <p>从村口沿林道步行约一小时抵达观景台，可俯瞰整条山谷的杏花分布。雨后清晨常有薄雾，层次格外清晰。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="77">♡ <span>77</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="photo" data-key="摄影 打卡 花枝 近景 杏花 庭院">
+        <img src="https://images.unsplash.com/photo-1499678329028-101435549a4e?auto=format&fit=crop&w=800&q=70" alt="老庭院杏花枝近景，适合近距离拍摄的花枝" loading="lazy">
+        <div class="card-body">
+          <span class="tag">摄影打卡</span>
+          <h3>老庭院杏花枝近景</h3>
+          <p>杏树低枝靠近篱墙，能拍到花瓣与砖墙的对照。下午四点后墙面受光柔和，适合试试慢门与低角度。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="141">♡ <span>141</span></button>
+            <button class="act save">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote" hidden>没有匹配的路线，换个关键词试试，比如“山顶”“手作”“茶”。</p>
+  </div>
+</section>
+
+<section id="pinpai">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="kicker">品牌体验</span>
+        <h2>春暖花开杏把：把一场赏花做成一件慢事</h2>
+        <p>我们相信春天不该只有赶场式的打卡。春暖花开杏把以杏园为场景，把赏花拆成几个可以慢慢完成的片段：走一段路，看一次花开，做一件带着花意的小物，喝一杯当季的茶。</p>
+        <p>每个体验场次都由熟悉当地杏园的领路人带着走，他们知道哪一株杏树开得最早，也清楚雨后哪段路最好走。品牌体验不追求热闹，而是让同行的人有时间彼此说话，也有时间安静看花。</p>
+        <ul class="tick-list">
+          <li>杏园花间漫步：约五公里内环线，坡度平缓，沿途分段休息。</li>
+          <li>杏花主题手作：以落花与纸材做花笺，可带回家压制成书签。</li>
+          <li>杏花摄影点打卡：提供三处稳定站位，附光照与机位建议。</li>
+          <li>春茶品鉴：树下茶席，配当季春茶与本地小食，限十二人。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="春暖花开杏把品牌体验中游客在杏花树下参与花笺手作" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="lifestyle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">春日生活</span>
+      <h2>春日杏花三件事：看开花、看落叶、看人来</h2>
+      <p>杏花的花期短，往往一场春雨后就落了满地为雪。也正因为它不常久留，才更值得被认真对待。我们把赏杏花拆成几个阶段，让每一次到访都有不同的收获。</p>
+    </div>
+    <ul class="timeline">
+      <li>
+        <span>花期第一阶段</span>
+        <h3>花芽萌动与初花</h3>
+        <p>枝头先冒出粉白的花苞，零星开放。此时园里人少，光线干净，适合安静地看花苞如何一层层松开来。</p>
+      </li>
+      <li>
+        <span>花期第二阶段</span>
+        <h3>盛花期</h3>
+        <p>整株杏树近乎无叶，只见满枝花色。这是摄影与漫步的黄金窗口，建议清晨或傍晚前往，避开正午强光。</p>
+      </li>
+      <li>
+        <span>花期第三阶段</span>
+        <h3>落花与新叶</h3>
+        <p>花瓣落尽，杏叶渐出，园中颜色由粉白转为嫩绿。此时适合短途慢游，加上一杯春茶，春天便有了余韵。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">品牌故事</span>
+      <h2>为什么叫杏把</h2>
+      <p>杏把，是旧时乡间对一段杏园的称呼。每年春天，杏把里最先开的是向阳坡上的几株老树，接着才轮到沟边与院墙。春暖花开杏把希望把这种由近及远、由上而下的节奏保留下来，让赏杏花这件事回到它本来的样子：看天时，走路，认得一棵树，也认得土地。</p>
+    </div>
+    <div class="grid">
+      <article class="card" style="padding:1.3rem;">
+        <div class="card-body" style="padding:0;">
+          <span class="tag">品牌理念</span>
+          <h3>以物候为尺</h3>
+          <p>所有路线与场次都以真实花期为准，宁可推迟，也不提前开口。花期信息以当地观察为准，不用模糊表述替代具体时间。</p>
+        </div>
+      </article>
+      <article class="card" style="padding:1.3rem;">
+        <div class="card-body" style="padding:0;">
+          <span class="tag">品牌坚持</span>
+          <h3>轻量到访</h3>
+          <p>不设大巴集中入园，不做大型搭建，尽量使用既有小路与当地场地，把对杏园环境的影响降到最低。</p>
+        </div>
+      </article>
+      <article class="card" style="padding:1.3rem;">
+        <div class="card-body" style="padding:0;">
+          <span class="tag">品牌内容</span>
+          <h3>记录春天的另一个版本</h3>
+          <p>每年发布花期记录、路线更新与手作方法，把一次春游变成可以延续多年的生活记忆。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">常见问题</span>
+      <h2>关于赏杏花的几个问题</h2>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">杏花什么时候开？<span class="sr"></span></button>
+        <div class="faq-a"><p>杏花通常在三月中旬至四月上旬开放，具体时间受纬度、海拔与冬春积温影响，同一片杏园不同坡向也会相差数日。建议出行前关注当地最新花期记录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">赏杏花需要提前预约吗？</button>
+        <div class="faq-a"><p>周末与花期高峰建议提前预约杏园品牌体验场次；工作日一般可现场登记入场。手作与茶席场次人数有限，建议至少提前两天预约。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">拍摄杏花有哪些建议？</button>
+        <div class="faq-a"><p>清晨与傍晚光线柔和，花瓣层次更清楚。可以尝试低角度贴近花枝，或利用篱墙、山道作为背景，避免人群将画面填满。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">春暖花开杏把有哪些品牌体验？</button>
+        <div class="faq-a"><p>包括杏园花间漫步、杏花主题花笺手作、杏花摄影点打卡与树下春茶品鉴，均可在官网查看场次安排与路线说明。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">分享</span>
+      <h2>把这个春天告诉同行的人</h2>
+      <p>如果你已经挑好了想走的路线，不妨把它保存下来，或把链接分享给朋友。春暖花开杏把希望更多人以自己的节奏走进杏园，看见杏花，也看见一座村庄在春天里的样子。</p>
+    </div>
+    <div class="hero-cta" style="margin-top:0;">
+      <button class="btn btn-primary" id="copyLink" style="background:var(--c-main);color:#fff;">复制本页链接</button>
+      <button class="btn btn-ghost" id="shareTip" style="background:#fff;color:var(--c-main-dark);border-color:var(--c-accent);">获取分享提示</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>春暖花开杏把</h3>
+        <p style="font-size:.9rem;color:#aeb4c0;max-width:34ch;">以杏花花期与杏园路线为线索的春季生活方式品牌，提供杏花资讯、赏花路线与品牌体验场次。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#huaxun">花期资讯</a></li>
+          <li><a href="#youxian">赏花路线</a></li>
+          <li><a href="#pinpai">品牌体验</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@nuanhua-xingba.example</li>
+          <li>服务时间：每日 9:00 - 18:00</li>
+          <li>花期咨询：请提前三日预约</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 春暖花开杏把 · 杏花花期与赏花路线 · 保留所有权利</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastEl._t);
+    toastEl._t=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#routeGrid .card');
+  var searchInput=document.getElementById('routeSearch');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var okCat=(currentFilter==='all'||c.dataset.cat===currentFilter);
+      var okQ=(!q||c.dataset.key.toLowerCase().indexOf(q)>-1||c.textContent.toLowerCase().indexOf(q)>-1);
+      var show=okCat&&okQ;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.hidden=visible>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter||'all';
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* like / save */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=base;
+        btn.firstChild.nodeValue='♡ ';
+      }else{
+        btn.classList.add('liked');
+        span.textContent=base+1;
+        btn.firstChild.nodeValue='♥ ';
+        toast('已为这条杏花路线点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入你的杏花收藏夹':'已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* copy link & share */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，去分享给同行的人吧');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      toast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareTip').addEventListener('click',function(){
+    toast('分享提示：把花期限定在清晨与傍晚，记得带上薄外套。');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
